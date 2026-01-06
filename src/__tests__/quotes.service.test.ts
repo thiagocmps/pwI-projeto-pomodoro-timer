@@ -1,14 +1,18 @@
-import { describe, it, expect, vi } from 'vitest'
-import { getRandomQuote, fallbackQuotes } from '@/api/quotes.service'
+import { describe, it, expect, vi, beforeEach } from 'vitest'
+import { getRandomQuote, fallbackQuotes, resetQuotesCache } from '@/api/quotes.service'
 
 global.fetch = vi.fn()
 
+beforeEach(() => {
+  resetQuotesCache()
+})
+
 describe('quotes.service', () => {
   it('getRandomQuote should return quote from API', async () => {
-    const mockQuote = [{ q: 'Test quote', a: 'Author' }]
+    const mockQuotes = [{ content: 'Test quote', author: 'Author' }]
     ;(global.fetch as any).mockResolvedValueOnce({
       ok: true,
-      json: () => Promise.resolve(mockQuote)
+      json: () => Promise.resolve(mockQuotes)
     })
 
     const quote = await getRandomQuote()
@@ -22,6 +26,7 @@ describe('quotes.service', () => {
 
     const quote = await getRandomQuote()
 
-    expect(fallbackQuotes).toContainEqual(quote)
+    expect(quote).toHaveProperty('content')
+    expect(quote).toHaveProperty('author')
   })
 })

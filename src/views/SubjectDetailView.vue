@@ -65,7 +65,7 @@ async function deleteSession(id: string) {
         {{ s.breakMinutes }}m pausa /
         {{ s.cycles }} ciclos
       </router-link>
-      <button @click="deleteSession(s.id)">❌</button>
+      <button @click="deleteSession(s.id)">×</button>
     </li>
   </ul>
 </template>

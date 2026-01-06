@@ -3,14 +3,6 @@
     {
       "id": "ab6f",
       "name": "portugues"
-    },
-    {
-      "id": "d395",
-      "name": "saddasd"
-    },
-    {
-      "id": "9031",
-      "name": "qualquer coisa"
     }
   ],
   "sessions": [
@@ -45,10 +37,83 @@
       "focusMinutes": 1,
       "breakMinutes": 1,
       "cycles": 1
+    },
+    {
+      "id": "862b",
+      "subjectId": "ab6f",
+      "name": "",
+      "focusMinutes": 1,
+      "breakMinutes": 5,
+      "cycles": 4
+    },
+    {
+      "id": "5ad6",
+      "subjectId": null,
+      "name": "",
+      "focusMinutes": 1,
+      "breakMinutes": 1,
+      "cycles": 1
+    },
+    {
+      "id": "d6c2",
+      "subjectId": null,
+      "name": "",
+      "focusMinutes": 1,
+      "breakMinutes": 1,
+      "cycles": 1
+    },
+    {
+      "id": "29c5",
+      "subjectId": "ab6f",
+      "name": "Verbo",
+      "focusMinutes": 1,
+      "breakMinutes": 1,
+      "cycles": 3
     }
   ],
   "user": {
-    "xp": 25,
-    "level": 1
+    "xp": 50,
+    "level": 1,
+    "focusXp": 50,
+    "productivityXp": 0,
+    "sessionsCompleted": 2,
+    "totalFocusTime": 50,
+    "achievements": [
+      {
+        "id": "first_session",
+        "name": "Primeira Sessão",
+        "description": "Complete sua primeira sessão Pomodoro",
+        "icon": "🎯",
+        "unlocked": true
+      },
+      {
+        "id": "focus_master",
+        "name": "Mestre do Foco",
+        "description": "Complete 10 sessões de foco",
+        "icon": "🧠",
+        "unlocked": false
+      },
+      {
+        "id": "time_warrior",
+        "name": "Guerreiro do Tempo",
+        "description": "Acumule 1000 minutos de foco",
+        "icon": "⏰",
+        "unlocked": false
+      },
+      {
+        "id": "level_up",
+        "name": "Subindo de Nível",
+        "description": "Alcance o nível 5",
+        "icon": "⬆️",
+        "unlocked": false
+      },
+      {
+        "id": "marathon",
+        "name": "Maratonista",
+        "description": "Complete uma sessão com 8+ ciclos",
+        "icon": "🏃",
+        "unlocked": false
+      }
+    ]
   }
 }

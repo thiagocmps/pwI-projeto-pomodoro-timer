@@ -49,10 +49,11 @@ onMounted(() => {
 <style scoped>
 .quote-card {
   padding: 1.5rem;
+  margin-top: 32px;
   border-radius: 12px;
-  background: var(--card-bg, #1f2933);
+  background: var(--card-bg, #2c3e50);
   color: white;
-  max-width: 500px;
+  max-width: 1000%;
 }
 
 blockquote {

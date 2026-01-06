@@ -19,7 +19,6 @@ const xpProgress = computed(() => (user.xp % 100) / 100 * 100)
   <p v-if="user.loading">Carregando...</p>
   <div v-else>
     <p>Nível: {{ user.level }}</p>
-    <p>XP: {{ user.xp }}</p>
     <div class="xp-bar">
       <div class="xp-fill" :style="{ width: xpProgress + '%' }"></div>
     </div>

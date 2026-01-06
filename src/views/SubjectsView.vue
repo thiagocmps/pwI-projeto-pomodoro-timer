@@ -30,7 +30,7 @@ async function deleteSubject(id: string) {
       <router-link :to="`/subjects/${s.id}`">
         {{ s.name }}
       </router-link>
-      <button @click="deleteSubject(s.id)">❌</button>
+      <button @click="deleteSubject(s.id)">×</button>
     </li>
   </ul>
 </template>
